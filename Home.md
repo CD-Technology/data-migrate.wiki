@@ -1,1 +1,1 @@
-Welcome to the data-migrate wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the data-migrate wiki!
